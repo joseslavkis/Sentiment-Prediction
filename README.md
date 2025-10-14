@@ -1,4 +1,4 @@
-El contenido de la imagen en formato Markdown es el siguiente:
+
 
 | Integrante | Tarea | Prom. Hs Semana |
 | :--- | :--- | :--- |
